@@ -1,0 +1,38 @@
+<!-- Khung chứa ảnh với hiệu ứng ánh sáng -->
+<div class="frame">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj0ir9-XTgKUuoH3gjA74_kOBouQduYnq10-o9Em-nYjVLcqhGBuGxe5HvzktBz30YoC3IX3Dq7aPqLqid1_wzYpAPeVspRnrrr420SFfhy69fXTk9o-gSMjpm47-Pm74NMICWIrozTW5T98j8NjwkousJKQJ42QlK4wCda8_worbyrVz_zhxmdGf4w10/s320/760.%20Ki%E1%BA%BFp%20%C4%91%C6%B0a%20%C4%91%C3%B2.jpeg" alt="ảnh của bạn">
+  <div class="shine"></div>
+</div>
+
+<style>
+/* chỉ áp dụng trong bài viết này */
+.frame {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 10px; /* bo góc ảnh */
+  max-width: 100%;
+}
+
+.frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.shine {
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+  transform: skewX(-25deg);
+  animation: shine 3s infinite;
+}
+
+@keyframes shine {
+  0%   { left: -75%; }
+  100% { left: 125%; }
+}
+</style>
